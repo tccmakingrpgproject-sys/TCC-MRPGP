@@ -205,8 +205,13 @@ body{
 }
 
 .foto-grupo img{
-    border: 5px solid #F1DCA7;
-    box-shadow: 0 8px 20px rgba(63, 45, 31, 0.25);
+    border: 3px solid #F1DCA7;
+    aspect-ratio: auto;
+    height: auto;
+    max-height: none;
+    max-width: 720px;
+    object-fit: contain;
+    margin: 0 auto;
 }
 
 .foto-vazia{

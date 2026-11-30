@@ -71,3 +71,14 @@
     .footer__sep { display: none; }
     .footer a { max-width: 100%; font-size: .9rem; }
 }
+
+/* PAINEL PRINCIPAL: tamanho unificado em todas as páginas (telas acima de 850px) */
+@media (min-width: 851px) {
+    .container {
+        box-sizing: border-box;
+        width: 96%;
+        max-width: 1500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
